@@ -12,14 +12,13 @@ I bring visual ideas into the digital space, combining distinctive aesthetics wi
 
 ### 01 / Creative practice
 
-**VISUAL**  
-Graphic design · Visual concepts · Digital design
+![Visual design, web development and AI exploration](./creative-practice.svg)
 
-**WEB**  
-Website design · Front-end development · Responsive interfaces
-
-**EXPLORATION**  
+Graphic design · Visual concepts · Digital design  
+Website design · Front-end development · Responsive interfaces  
 Creative coding · AI-assisted workflows · Digital experiments
+
+---
 
 ### 02 / Tools & technologies
 
