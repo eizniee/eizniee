@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="310" viewBox="0 0 1600 310" role="img" aria-labelledby="title desc">
+<title id="title">Good design. Real function. Endless curiosity.</title><desc id="desc">Editorial closing banner in warm ivory, cobalt and espresso brown.</desc>
+<rect width="1600" height="310" fill="#38251F"/><rect x="1120" width="480" height="310" fill="#1836C5"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#F3EEE6">
+<text x="48" y="39" font-size="21" font-weight="700" letter-spacing="2">EIZNIEE / END NOTE</text>
+<text x="45" y="117" font-size="69" font-weight="700" letter-spacing="-2">GOOD DESIGN.</text>
+<text x="45" y="188" font-size="69" font-weight="700" letter-spacing="-2">REAL FUNCTION.</text>
+<text x="45" y="259" font-size="69" font-weight="700" letter-spacing="-2">ENDLESS CURIOSITY.</text>
+<text x="1160" y="39" font-size="21" font-weight="700" letter-spacing="2">DESIGN / CODE</text>
+<text x="1160" y="279" font-size="21" font-weight="700" letter-spacing="2">ANGELINA EIZNER</text>
+</g>
+<g fill="none" stroke="#F3EEE6"><path d="M48 54H1070M1160 54H1560M1160 253H1560" opacity=".65" stroke-width="2"/><rect x="1255" y="79" width="210" height="150" stroke-width="2" opacity=".6"/><path d="M1295 202L1425 102M1320 102H1425V207" stroke-width="10"/></g>
+</svg>
