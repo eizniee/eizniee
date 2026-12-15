@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="400" viewBox="0 0 1600 400" role="img" aria-labelledby="title desc">
+  <title id="title">Angelina Eizner — Graphic design and creative web development</title>
+  <desc id="desc">A bold typographic banner in cobalt blue, espresso brown and warm ivory.</desc>
+  <rect width="1600" height="400" fill="#1836C5"/>
+  <rect x="1120" width="480" height="400" fill="#38251F"/>
+  <g fill="#F3EEE6" font-family="Arial, Helvetica, sans-serif">
+    <text x="64" y="47" font-size="19" font-weight="700" letter-spacing="3">EIZNIEE / DESIGN &amp; CODE</text>
+    <text x="1060" y="47" text-anchor="end" font-size="19" letter-spacing="2">01 — PROFILE</text>
+    <text x="54" y="179" font-size="139" font-weight="700" letter-spacing="-7">ANGELINA</text>
+    <text x="54" y="307" font-size="139" font-weight="700" letter-spacing="-7">EIZNER</text>
+    <path d="M64 331H1060" stroke="#F3EEE6" stroke-width="1.5" opacity="0.75"/>
+    <text x="64" y="370" font-size="23" font-weight="700" letter-spacing="1">GRAPHIC DESIGN / CREATIVE WEB DEVELOPMENT</text>
+    <text x="1060" y="370" text-anchor="end" font-size="19" letter-spacing="2">01 / 01</text>
+    <text x="1160" y="47" font-size="19" font-weight="700" letter-spacing="2">VISUAL / DIGITAL</text>
+    <text x="1160" y="326" font-size="38" font-weight="700" letter-spacing="-1">FORM.</text>
+    <text x="1160" y="366" font-size="38" font-weight="700" letter-spacing="-1">FUNCTION.</text>
+  </g>
+  <g stroke="#F3EEE6" stroke-width="2" fill="none">
+    <rect x="1160" y="76" width="400" height="202"/>
+    <path d="M1260 76V278M1360 76V278M1460 76V278M1160 177H1560" opacity="0.32"/>
+    <path d="M1160 278L1360 76L1560 278M1260 177H1460" stroke-width="4"/>
+    <path d="M1494 104H1533V143M1533 104L1493 144" stroke-width="3"/>
+  </g>
+</svg>
