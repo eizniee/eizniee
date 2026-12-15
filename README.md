@@ -4,7 +4,7 @@
 
 I'm Angelina Eizner, a multidisciplinary designer working across brand identity, visual communication and creative web development. I turn visual ideas into functional digital experiences through design, code and AI-assisted workflows.
 
-[VISIT MY STUDIO ↗](https://ibds.space/)
+[EXPLORE SELECTED WORK ↓](#01--selected-work)
 
 ---
 
@@ -14,7 +14,7 @@ I'm Angelina Eizner, a multidisciplinary designer working across brand identity,
 
 <sub>FEATURED PROJECT — 01 / WEB & DIGITAL COMMERCE</sub>
 
-[![IBDS — Independent Brand Design Studio website](./ibds-cover.webp)](https://github.com/eizniee/ibds-platform)
+[![IBDS — Independent Brand Design Studio website](./ibds-cover.webp)](https://github.com/eizniee/eizniee/blob/main/ibds-case.md)
 
 ### IBDS — Independent Brand Design Studio
 
@@ -22,25 +22,25 @@ My own digital commerce platform, from visual concept and interface design to AI
 
 <sub>WEB DESIGN · DEVELOPMENT · ADMIN PANEL · E-COMMERCE · AUTOMATION</sub>
 
-[VIEW CASE STUDY ↗](https://github.com/eizniee/ibds-platform) &nbsp; / &nbsp; [LIVE WEBSITE ↗](https://ibds.space/)
+[VIEW CASE STUDY ↗](https://github.com/eizniee/eizniee/blob/main/ibds-case.md) &nbsp; / &nbsp; [LIVE WEBSITE ↗](https://ibds.space/)
 
 <br>
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/eizniee/bitter-bliss"><img src="./bitter-bliss-cover.webp" width="100%" alt="Bitter Bliss — coffee house visual identity" /></a>
+<a href="https://github.com/eizniee/eizniee/blob/main/bitter-bliss-case.md"><img src="./bitter-bliss-cover.webp" width="100%" alt="Bitter Bliss — coffee house visual identity" /></a>
 <h3>02 / BITTER BLISS</h3>
 <sub>COFFEE HOUSE — BRAND IDENTITY</sub>
 <p>Typography, illustration, packaging and tactile visual identity.</p>
-<a href="https://github.com/eizniee/bitter-bliss">VIEW PROJECT ↗</a>
+<a href="https://github.com/eizniee/eizniee/blob/main/bitter-bliss-case.md">VIEW PROJECT ↗</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/eizniee/glazur"><img src="./glazur-cover.webp" width="100%" alt="Glazur — colorful ceramic studio identity" /></a>
+<a href="https://github.com/eizniee/eizniee/blob/main/glazur-case.md"><img src="./glazur-cover.webp" width="100%" alt="Glazur — colorful ceramic studio identity" /></a>
 <h3>03 / GLAZUR</h3>
 <sub>CERAMIC STUDIO — BRAND IDENTITY</sub>
 <p>Bold color, playful geometry and modular graphic systems.</p>
-<a href="https://github.com/eizniee/glazur">VIEW PROJECT ↗</a>
+<a href="https://github.com/eizniee/eizniee/blob/main/glazur-case.md">VIEW PROJECT ↗</a>
 </td>
 </tr>
 </table>
@@ -49,13 +49,13 @@ My own digital commerce platform, from visual concept and interface design to AI
 
 <sub>04 / VISUAL EXPLORATION — WORK IN PROGRESS</sub>
 
-<a href="https://github.com/eizniee/moth-and-co"><img src="./moth-cover.webp" width="100%" alt="MOTH&amp;CO — olive green stationery with a moth emblem" /></a>
+<a href="https://github.com/eizniee/eizniee/blob/main/moth-and-co-case.md"><img src="./moth-cover.webp" width="100%" alt="MOTH&amp;CO — olive green stationery with a moth emblem" /></a>
 
 ### MOTH&CO — Knitwear studio
 
 An evolving brand identity concept exploring organic forms, muted colors and tactile visual language.
 
-[VIEW CONCEPT ↗](https://github.com/eizniee/moth-and-co)
+[VIEW CONCEPT ↗](https://github.com/eizniee/eizniee/blob/main/moth-and-co-case.md)
 
 ---
 
